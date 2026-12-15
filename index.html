@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Billot, découpes et races</title>
+<meta name="claude:search" content="Aide-mémoire de boucherie en français : morceaux du bœuf, du veau, de l'agneau et du porc, avec un schéma de découpe cliquable, une recherche et la liste des races françaises.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#7a1f26">
+<style>
+:root{--bg:#f7f2ea;--card:#fff;--ink:#241a17;--mut:#776a62;--line:#e4d9cc;--ac:#8d2630;--zone:#e9c9bd}
+@media(prefers-color-scheme:dark){:root{--bg:#161110;--card:#221b19;--ink:#f3ebe4;--mut:#a99a91;--line:#382d29;--ac:#e0707a;--zone:#4a302c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:14px 14px 40px}
+h1{font:700 26px Georgia,serif;margin:4px 0 12px;color:var(--ac)}
+h2{font:700 17px Georgia,serif;margin:20px 0 8px}
+.row{display:flex;gap:6px;overflow-x:auto;padding:3px 0}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:20px;padding:8px 14px;white-space:nowrap;cursor:pointer}
+button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--bg);font-weight:600}
+input{width:100%;font:inherit;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin:8px 0}
+svg{width:100%;height:auto;display:block}
+.z{fill:var(--zone);stroke:var(--bg);stroke-width:2;cursor:pointer}.z.on{fill:var(--ac)}
+.zt{font:600 11px system-ui;fill:var(--ink);text-anchor:middle;pointer-events:none}.zt.on{fill:var(--bg)}
+.it{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0}
+.it b{display:block}.it small{color:var(--mut);display:block}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:8px;padding:1px 7px;margin:5px 4px 0 0;color:var(--ac)}
+p.n{color:var(--mut);font-size:13px}
+</style></head><body><main>
+<h1>Le Billot</h1>
+<div class="row" id="sp"></div>
+<div class="row" id="vw"></div>
+<input id="q" type="search" placeholder="Chercher un morceau ou une race (toutes espèces)">
+<div id="out"></div>
+</main><script src="app.js"></script></body></html>
